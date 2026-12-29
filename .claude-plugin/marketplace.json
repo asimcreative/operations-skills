@@ -1,0 +1,16 @@
+{
+  "name": "operations-skills",
+  "description": "Operations managers and small business owners who want SOPs, checklists, process maps and handovers so the work runs without one person. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "operations-skills",
+      "source": "./",
+      "description": "Operations managers and small business owners who want SOPs, checklists, process maps and handovers so the work runs without one person. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}

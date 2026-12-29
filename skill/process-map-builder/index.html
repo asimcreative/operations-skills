@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Map Builder with SIPOC and Swimlanes: free agent skill | Operations Skills</title>
+<meta name="description" content="Maps how work really flows today, from a one-page SIPOC to a swimlane process map with handoffs, waits, decisions and rework loops, written as a step table...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/operations-skills/skill/process-map-builder/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Operations Skills">
+<meta property="og:title" content="Process Map Builder with SIPOC and Swimlanes: free agent skill | Operations Skills">
+<meta property="og:description" content="Maps how work really flows today, from a one-page SIPOC to a swimlane process map with handoffs, waits, decisions and rework loops, written as a step table and as editable flowchart text. Use when...">
+<meta property="og:url" content="https://asimcreative.github.io/operations-skills/skill/process-map-builder/">
+<meta property="og:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Operations Skills: 18 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a3d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/operations-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Process Map Builder with SIPOC and Swimlanes","name":"Process Map Builder with SIPOC and Swimlanes","description":"Maps how work really flows today, from a one-page SIPOC to a swimlane process map with handoffs, waits, decisions and rework loops, written as a step table and as editable flowchart text. Use when someone asks to \"map our process\", \"process mapping\", \"draw a swimlane diagram\", \"make a flowchart of how orders work\", \"SIPOC\", \"current state map\", or cannot see why a process is slow, who owns which step, or where work gets lost between teams.","url":"https://asimcreative.github.io/operations-skills/skill/process-map-builder/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"process map builder, operations-management, sop, standard-operating-procedures, sop-template, checklists","isPartOf":{"@type":"CreativeWork","name":"Operations Skills","url":"https://asimcreative.github.io/operations-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/operations-skills/skill/process-map-builder/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Operations Skills","item":"https://asimcreative.github.io/operations-skills/"},{"@type":"ListItem","position":2,"name":"Process Map Builder with SIPOC and Swimlanes","item":"https://asimcreative.github.io/operations-skills/skill/process-map-builder/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Operations Skills</a> / Process Map Builder with SIPOC and Swimlanes</nav>
+<h1>Process Map Builder with SIPOC and Swimlanes</h1>
+<p>Maps how work really flows today, from a one-page SIPOC to a swimlane process map with handoffs, waits, decisions and rework loops, written as a step table and as editable flowchart text. Use when someone asks to &quot;map our process&quot;, &quot;process mapping&quot;, &quot;draw a swimlane diagram&quot;, &quot;make a flowchart of how orders work&quot;, &quot;SIPOC&quot;, &quot;current state map&quot;, or cannot see why a process is slow, who owns which step, or where work gets lost between teams.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/operations-skills/blob/main/skills/process-map-builder/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A process map shows the path one unit of work takes from the moment it starts to the moment the customer has what they need. The value is rarely the drawing. It is the moment a team sees, on one page, that an invoice waits three days in an inbox nobody owns, or that work goes back to the start twice. This skill maps the current state honestly first, and only then talks about the future state.</p>
+<h2 id="set-the-frame">Set the frame</h2>
+<p>Agree these with the user before drawing a single box. Most bad maps come from a fuzzy frame.</p>
+<ul><li><strong>One unit of work.</strong> &quot;One customer order&quot;, &quot;one new employee&quot;, &quot;one support ticket&quot;. Not &quot;sales&quot;.</li><li><strong>Start and end.</strong> The first and last event, stated as things that happen: &quot;Customer submits the order form&quot; to &quot;Customer receives the parcel&quot;.</li><li><strong>Level of detail.</strong> A map for leaders fits on one page with 5 to 10 boxes. A map to fix a problem goes down to each handoff. Pick one per map.</li><li><strong>Current or future.</strong> Map the current state first, as it really runs on a normal day, including the workarounds. A map of how it is supposed to work hides the problems you came to find.</li><li><strong>Who knows the truth.</strong> The people who do each step, not only their manager.</li></ul>
+<h2 id="start-with-a-sipoc">Start with a SIPOC</h2>
+<p>A SIPOC is a five-column table that fixes the edges of the process before the detail. Fill it right to left: customers and outputs first, because the process exists for them.</p>
+<pre><code class="language-text">Suppliers        Inputs              Process (5-7 steps)     Outputs              Customers
+Customer         Order form          1 Receive order         Packed parcel        Customer
+Payment gateway  Payment status      2 Check payment         Tracking email       Customer
+Warehouse        Stock record        3 Pick items            Updated stock count  Finance
+Courier          Pickup schedule     4 Pack and label        Courier manifest     Courier
+                                     5 Hand to courier
+                                     6 Send tracking</code></pre>
+<h2 id="build-the-swimlane-map">Build the swimlane map</h2>
+<ol><li><strong>List the lanes.</strong> One lane per role, team or system that touches the work. Include the customer and important systems as lanes if they act or wait.</li><li><strong>Walk one real case.</strong> Pick a recent real example and trace it. Ask at each step: what arrives, what do you do, what decision do you make, where does it go next, how long does it usually wait before you pick it up?</li><li><strong>Draw steps as boxes, decisions as diamonds</strong> with labelled exits (Yes / No, or the actual conditions).</li><li><strong>Mark every handoff</strong> where work crosses a lane. Handoffs are where work waits, gets lost or loses information.</li><li><strong>Mark waits.</strong> Note the typical waiting time before each step, separately from the time spent working on it. Waiting usually dwarfs working time, and that is where the improvement usually is.</li><li><strong>Mark rework loops.</strong> Any arrow that goes backwards: corrections, approvals rejected, missing information chased.</li><li><strong>Mark pain points</strong> with a short note from the people who do the work, in their words.</li><li><strong>Check with a second real case</strong>, ideally an awkward one, to find the branches the first case missed.</li></ol>
+<h2 id="write-it-as-text-the-user-can-edit">Write it as text the user can edit</h2>
+<p>A map in a diagram language is easy to change and to keep in version control. A flowchart text format such as Mermaid works in many wikis and code hosts. Keep labels short.</p>
+<pre><code class="language-text">flowchart LR
+  subgraph Customer
+    A[Submit order]
+  end
+  subgraph Sales
+    B{Payment cleared?}
+    C[Chase payment]
+  end
+  subgraph Warehouse
+    D[Pick items]
+    E[Pack and label]
+  end
+  A --&gt; B
+  B -- No --&gt; C --&gt; B
+  B -- Yes --&gt; D --&gt; E</code></pre>
+<p>If the user prefers a drawing tool, give the same content as a step table: step number, lane, action, input, output, typical wait, typical work time, notes.</p>
+<h2 id="read-the-map-for-problems">Read the map for problems</h2>
+<p>Go through the finished current-state map and list:</p>
+<ul><li>Handoffs that could be removed, or done by the same role.</li><li>Steps that only check or approve, and what they have caught recently. An approval that never rejects anything may not need to exist, but ask why it was added first.</li><li>Waits longer than the work itself, and what the work waits for.</li><li>Rework loops, and what causes the work to come back.</li><li>Steps with no clear owner, or with two owners.</li><li>Information that is typed in twice, in two systems.</li></ul>
+<p>Measured times beat remembered times. If the team only has estimates, label them as estimates and suggest measuring a sample (see the task-time-study skill).</p>
+<h2 id="future-state">Future state</h2>
+<p>Only after the current state is agreed, draw the future state with the same frame and lanes. Change a small number of things at a time, and write each change as a proposal with its owner and how its effect will be checked. Changing who does what affects people's jobs, so the agent presents options; the user decides and talks to the people affected.</p>
+<h2 id="deliver">Deliver</h2>
+<p>The SIPOC, the swimlane map in text form, the step table, a ranked list of problems with the evidence for each, and the open questions where the people interviewed did not agree.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/operations-skills --skill process-map-builder</code></pre><p>Or copy the <code>skills/process-map-builder</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#set-the-frame">Set the frame</a></li><li><a href="#start-with-a-sipoc">Start with a SIPOC</a></li><li><a href="#build-the-swimlane-map">Build the swimlane map</a></li><li><a href="#write-it-as-text-the-user-can-edit">Write it as text the user can edit</a></li><li><a href="#read-the-map-for-problems">Read the map for problems</a></li><li><a href="#future-state">Future state</a></li><li><a href="#deliver">Deliver</a></li></ul></div>
+<div class="box"><h2>More Operations Skills</h2><ul><li><a href="../automation-candidate-review/">Process Automation Candidate Review</a></li><li><a href="../bottleneck-finder/">Process Bottleneck Finder</a></li><li><a href="../capacity-planner/">Staffing Capacity Planner</a></li><li><a href="../checklist-designer/">Operations Checklist Designer</a></li><li><a href="../escalation-matrix-builder/">Escalation Matrix Builder</a></li><li><a href="../operations-manual-builder/">Operations Manual Builder for Small Business</a></li><li><a href="../operations-metrics-setup/">Operations KPI and Metrics Setup</a></li><li><a href="../process-change-trial/">Process Change Trial with PDCA</a></li><li><a href="../process-compliance-audit/">Internal Process Compliance Audit</a></li><li><a href="../raci-chart-builder/">RACI Matrix Builder</a></li><li><a href="../recurring-problem-root-cause/">Root Cause Analysis for Recurring Problems</a></li><li><a href="../recurring-task-calendar/">Recurring Task and Renewals Calendar</a></li><li><a href="../role-handover-plan/">Role Handover and Knowledge Transfer Plan</a></li><li><a href="../shift-handover-log/">Shift Handover Log Template</a></li><li><a href="../sop-library-control/">SOP Document Control and Version Library</a></li><li><a href="../sop-writer/">SOP Writer for Standard Operating Procedures</a></li><li><a href="../task-time-study/">Task Time Study for Standard Times</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

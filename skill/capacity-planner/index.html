@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staffing Capacity Planner: free agent skill | Operations Skills</title>
+<meta name="description" content="Works out how many people, hours or machines a process needs to meet expected demand, from workload per unit, available time after breaks, absence and other...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/operations-skills/skill/capacity-planner/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Operations Skills">
+<meta property="og:title" content="Staffing Capacity Planner: free agent skill | Operations Skills">
+<meta property="og:description" content="Works out how many people, hours or machines a process needs to meet expected demand, from workload per unit, available time after breaks, absence and other lost time, and the peaks in the week or...">
+<meta property="og:url" content="https://asimcreative.github.io/operations-skills/skill/capacity-planner/">
+<meta property="og:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Operations Skills: 18 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a3d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/operations-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Staffing Capacity Planner","name":"Staffing Capacity Planner","description":"Works out how many people, hours or machines a process needs to meet expected demand, from workload per unit, available time after breaks, absence and other lost time, and the peaks in the week or season, then compares the need with the current team and lists ways to close the gap. Use when someone asks \"how many staff do I need\", \"staffing calculation\", \"capacity plan\", \"workload calculation\", \"can we handle the holiday peak\", \"takt time\", \"Erlang C\", \"are we understaffed\", or is planning hiring, overtime or a rota.","url":"https://asimcreative.github.io/operations-skills/skill/capacity-planner/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"capacity planner, operations-management, sop, standard-operating-procedures, sop-template, checklists","isPartOf":{"@type":"CreativeWork","name":"Operations Skills","url":"https://asimcreative.github.io/operations-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/operations-skills/skill/capacity-planner/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Operations Skills","item":"https://asimcreative.github.io/operations-skills/"},{"@type":"ListItem","position":2,"name":"Staffing Capacity Planner","item":"https://asimcreative.github.io/operations-skills/skill/capacity-planner/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Operations Skills</a> / Staffing Capacity Planner</nav>
+<h1>Staffing Capacity Planner</h1>
+<p>Works out how many people, hours or machines a process needs to meet expected demand, from workload per unit, available time after breaks, absence and other lost time, and the peaks in the week or season, then compares the need with the current team and lists ways to close the gap. Use when someone asks &quot;how many staff do I need&quot;, &quot;staffing calculation&quot;, &quot;capacity plan&quot;, &quot;workload calculation&quot;, &quot;can we handle the holiday peak&quot;, &quot;takt time&quot;, &quot;Erlang C&quot;, &quot;are we understaffed&quot;, or is planning hiring, overtime or a rota.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/operations-skills/blob/main/skills/capacity-planner/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Capacity planning turns a demand forecast into the people and hours needed to meet it, and shows the gap before it hurts. The arithmetic is simple. The traps are in the inputs: optimistic task times, forgetting time lost to breaks, leave and meetings, and planning for the average day when the problem is the peak hour. This skill builds the plan step by step and shows every assumption so the user can change it.</p>
+<h2 id="gather-inputs">Gather inputs</h2>
+<ul><li><strong>Demand</strong> per period: units per day or week, and its pattern. Busy days, busy hours, seasonal peaks. Ask for history if it exists; a forecast with no history behind it should be labelled as a guess.</li><li><strong>Workload per unit:</strong> hands-on time for one unit at each step, measured if possible (see the task-time-study skill). Include rework at its real rate.</li><li><strong>Non-unit work:</strong> meetings, training, admin, cleaning, handovers. This often takes a large share of a week and is left out.</li><li><strong>Available time per person:</strong> contracted hours, then the time lost to breaks, holidays, sick leave and training. Ask for the team's own figures. Rules on hours, breaks and leave differ by country and contract; the agent does not assume them.</li><li><strong>Service target:</strong> must every order ship the same day? Must every call be answered within a set time? The target decides whether you plan for the average or the peak.</li><li><strong>Current team:</strong> people per role, skills, who can cover which steps.</li></ul>
+<h2 id="the-core-calculation">The core calculation</h2>
+<pre><code class="language-text">workload hours      = demand units x hours per unit  (+ rework)  + non-unit hours
+productive hours    = contracted hours x (1 - lost time share)
+people needed       = workload hours / productive hours per person
+gap                 = people needed - people available (by role and by period)
+
+takt time           = available production time / units demanded in that time
+                      (the pace at which one unit must finish to keep up with demand)</code></pre>
+<p>Worked example, hypothetical numbers. A support team gets 1,200 emails a week. Each takes 0.15 hours on average, plus about 10% that need a second reply. Non-ticket work is 4 hours per person per week.</p>
+<pre><code class="language-text">ticket hours        = 1,200 x 0.15 x 1.10 = 198 hours
+contracted          = 40 hours per person
+lost time share     = 0.20 (the team's own figure for leave, sickness, training, breaks)
+productive          = 40 x 0.80 = 32 hours, minus 4 non-ticket = 28 hours for tickets
+people needed       = 198 / 28 = 7.1, so about 8 people to cover the average week</code></pre>
+<p>Here the non-ticket hours come off each person's available time instead of being added to the workload. Either way is fine; do it once, not both. The 1.10 assumes a second reply takes as long as a first one; if it is quicker, give it its own time. The result, 7.1, rounds up to 8 people for the average week, and that is a floor: now check the peak.</p>
+<h2 id="plan-for-the-peak-not-the-average">Plan for the peak, not the average</h2>
+<p>A team sized for the average week will fall behind every busy period. Split the demand by the period that matters for the service target:</p>
+<ul><li>If the target is &quot;same day&quot;, work out the need for the busiest day of the week.</li><li>If the target is &quot;answered within minutes&quot;, work by the hour. For live queues such as phone lines, there are queueing models (Erlang C is the common one) that turn calls per interval, handle time and a target answer time into the number of agents. Use a proper calculator for it and note that the basic model assumes calls arrive at random around a steady average rate and that nobody hangs up while waiting, so it can be off in real queues.</li><li>For seasonal peaks, plan the peak weeks separately and decide early how to cover them: temporary staff, overtime, cross-trained people from other teams, or a longer promised time for customers.</li></ul>
+<p>Running a team close to full utilisation all the time makes queues grow when anything varies (see the bottleneck-finder skill). Leave headroom and say how much.</p>
+<h2 id="options-to-close-a-gap">Options to close a gap</h2>
+<p>Present choices with their trade-offs; the user decides.</p>
+<ul><li>Reduce workload per unit: fix the top causes of rework, templates, better tools.</li><li>Shift demand: book slots, move non-urgent work to quiet periods, set customer expectations.</li><li>Shift supply: change shift start times to match the peak, part-time staff for peak hours.</li><li>Cross-train so people can move to the busy step.</li><li>Overtime: quick, but costly and tiring if it becomes normal.</li><li>Hire: slowest to take effect because of recruiting and training time; add that lead time to the plan.</li></ul>
+<h2 id="sense-checks">Sense checks</h2>
+<ul><li>Does the result match reality? If the model says the current team is enough but the backlog is growing, an input is wrong, often task time or lost time.</li><li>Run the plan with demand 10% lower and 10% higher, and with task time a little worse. Show how sensitive the answer is.</li><li>Check skills, not just heads: eight people are not enough if only two can do a step.</li></ul>
+<h2 id="approval-and-limits">Approval and limits</h2>
+<p>Staffing, overtime and hiring cost money and affect people's lives. The agent builds the plan and the options with the numbers shown. It does not change rotas, offer shifts, post jobs or tell staff anything until the user has decided. Labour law on hours and rest periods is local; tell the user to check it for their country and contract types.</p>
+<h2 id="deliver">Deliver</h2>
+<p>The input table with the source of every figure, the calculation, the peak analysis, the gap by role and period, the sensitivity range, and the options with cost and lead time.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/operations-skills --skill capacity-planner</code></pre><p>Or copy the <code>skills/capacity-planner</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-inputs">Gather inputs</a></li><li><a href="#the-core-calculation">The core calculation</a></li><li><a href="#plan-for-the-peak-not-the-average">Plan for the peak, not the average</a></li><li><a href="#options-to-close-a-gap">Options to close a gap</a></li><li><a href="#sense-checks">Sense checks</a></li><li><a href="#approval-and-limits">Approval and limits</a></li><li><a href="#deliver">Deliver</a></li></ul></div>
+<div class="box"><h2>More Operations Skills</h2><ul><li><a href="../automation-candidate-review/">Process Automation Candidate Review</a></li><li><a href="../bottleneck-finder/">Process Bottleneck Finder</a></li><li><a href="../checklist-designer/">Operations Checklist Designer</a></li><li><a href="../escalation-matrix-builder/">Escalation Matrix Builder</a></li><li><a href="../operations-manual-builder/">Operations Manual Builder for Small Business</a></li><li><a href="../operations-metrics-setup/">Operations KPI and Metrics Setup</a></li><li><a href="../process-change-trial/">Process Change Trial with PDCA</a></li><li><a href="../process-compliance-audit/">Internal Process Compliance Audit</a></li><li><a href="../process-map-builder/">Process Map Builder with SIPOC and Swimlanes</a></li><li><a href="../raci-chart-builder/">RACI Matrix Builder</a></li><li><a href="../recurring-problem-root-cause/">Root Cause Analysis for Recurring Problems</a></li><li><a href="../recurring-task-calendar/">Recurring Task and Renewals Calendar</a></li><li><a href="../role-handover-plan/">Role Handover and Knowledge Transfer Plan</a></li><li><a href="../shift-handover-log/">Shift Handover Log Template</a></li><li><a href="../sop-library-control/">SOP Document Control and Version Library</a></li><li><a href="../sop-writer/">SOP Writer for Standard Operating Procedures</a></li><li><a href="../task-time-study/">Task Time Study for Standard Times</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

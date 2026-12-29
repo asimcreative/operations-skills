@@ -1,0 +1,21 @@
+{
+  "name": "operations-skills",
+  "description": "Operations managers and small business owners who want SOPs, checklists, process maps and handovers so the work runs without one person. 18 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/operations-skills/",
+  "repository": "https://github.com/asimcreative/operations-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "operations-management",
+    "sop",
+    "standard-operating-procedures"
+  ]
+}

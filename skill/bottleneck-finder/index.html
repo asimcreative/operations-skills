@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Bottleneck Finder: free agent skill | Operations Skills</title>
+<meta name="description" content="Finds the bottleneck in a process, the one step that limits how much the whole chain can deliver, using queues, capacity per step, utilisation and Little's...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/operations-skills/skill/bottleneck-finder/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Operations Skills">
+<meta property="og:title" content="Process Bottleneck Finder: free agent skill | Operations Skills">
+<meta property="og:description" content="Finds the bottleneck in a process, the one step that limits how much the whole chain can deliver, using queues, capacity per step, utilisation and Little's Law, then plans how to get more from that...">
+<meta property="og:url" content="https://asimcreative.github.io/operations-skills/skill/bottleneck-finder/">
+<meta property="og:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Operations Skills: 18 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/operations-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a3d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/operations-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Process Bottleneck Finder","name":"Process Bottleneck Finder","description":"Finds the bottleneck in a process, the one step that limits how much the whole chain can deliver, using queues, capacity per step, utilisation and Little's Law, then plans how to get more from that step before spending on anything else, in the spirit of the theory of constraints. Use when someone says \"work keeps piling up\", \"we're always behind\", \"bottleneck analysis\", \"where is our bottleneck\", \"orders take too long\", \"should we hire more people\", \"throughput is too low\", or wants to know which step to fix first.","url":"https://asimcreative.github.io/operations-skills/skill/bottleneck-finder/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"bottleneck finder, operations-management, sop, standard-operating-procedures, sop-template, checklists","isPartOf":{"@type":"CreativeWork","name":"Operations Skills","url":"https://asimcreative.github.io/operations-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/operations-skills/skill/bottleneck-finder/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Operations Skills","item":"https://asimcreative.github.io/operations-skills/"},{"@type":"ListItem","position":2,"name":"Process Bottleneck Finder","item":"https://asimcreative.github.io/operations-skills/skill/bottleneck-finder/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Operations Skills</a> / Process Bottleneck Finder</nav>
+<h1>Process Bottleneck Finder</h1>
+<p>Finds the bottleneck in a process, the one step that limits how much the whole chain can deliver, using queues, capacity per step, utilisation and Little's Law, then plans how to get more from that step before spending on anything else, in the spirit of the theory of constraints. Use when someone says &quot;work keeps piling up&quot;, &quot;we're always behind&quot;, &quot;bottleneck analysis&quot;, &quot;where is our bottleneck&quot;, &quot;orders take too long&quot;, &quot;should we hire more people&quot;, &quot;throughput is too low&quot;, or wants to know which step to fix first.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/operations-skills/blob/main/skills/bottleneck-finder/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>In any chain of steps, one step limits how much the whole chain can finish. Making any other step faster only grows the pile in front of the slow one. Finding that step, and getting the most from it, usually does more than a broad push to make everyone work harder. This skill finds the constraint with evidence, not opinion, and keeps the user from spending on the wrong step.</p>
+<h2 id="get-the-facts">Get the facts</h2>
+<p>Ask for the process steps in order (a map from the process-map-builder skill is ideal), and for each step:</p>
+<ul><li>How many people or machines work on it, and for how many hours a day.</li><li>How long one unit takes there, as typical working time. A range is fine; ask whether it was measured or estimated.</li><li>How much work is waiting in front of it right now, and whether that pile is growing, shrinking or steady.</li><li>How often it is idle because it is waiting for input, and how often it is blocked because the next step cannot take its output.</li><li>Demand: how many units arrive per day or week.</li><li>Rework: what share of units come back to this step.</li></ul>
+<p>If the user has system data, such as ticket timestamps, order status times or machine logs, ask for an export. Timestamps beat memory.</p>
+<h2 id="four-signs-of-the-constraint">Four signs of the constraint</h2>
+<p>Look for a step that shows several of these at once:</p>
+<ol><li><strong>The largest and growing queue</strong> in front of it.</li><li><strong>Busy all the time</strong> while the steps after it are sometimes idle waiting for work.</li><li><strong>Lowest capacity</strong> compared with demand, once you do the arithmetic below.</li><li><strong>Everyone already talks about it:</strong> &quot;we're waiting on approvals&quot;, &quot;the oven is full&quot;.</li></ol>
+<p>A step that looks busy is not always the constraint. A step can be busy because it does a lot of rework, or because people stay busy whatever the load. Check the numbers.</p>
+<h2 id="capacity-arithmetic">Capacity arithmetic</h2>
+<pre><code class="language-text">capacity per step  = (units of resource) x (available hours) / (hours per unit)
+utilisation        = demand / capacity
+constraint         = step with the highest utilisation (lowest capacity vs demand)
+
+Little's Law (in a steady state):
+  average work in progress = throughput x average time in the process
+  so: average time in the process = WIP / throughput</code></pre>
+<p>Worked example with hypothetical numbers. A small print shop gets 40 jobs a day.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>People</th><th>Hours/day each</th><th>Hours per job</th><th>Capacity/day</th><th>Utilisation</th></tr></thead><tbody><tr><td>Quote</td><td>1</td><td>7</td><td>0.10</td><td>70</td><td>57%</td></tr><tr><td>Design check</td><td>1</td><td>7</td><td>0.20</td><td>35</td><td>114%</td></tr><tr><td>Print</td><td>2 machines</td><td>8</td><td>0.25</td><td>64</td><td>63%</td></tr><tr><td>Pack</td><td>1</td><td>7</td><td>0.15</td><td>47</td><td>86%</td></tr></tbody></table></div>
+<p>Design check can do 35 a day against 40 arriving, so its queue grows by about 5 a day and it is the constraint. If 60 jobs are in the shop today and 35 finish per day, dividing gives about 60 / 35, or 1.7 days in the shop. Treat that as a snapshot, not a settled figure: Little's Law only holds when work in progress is stable, and here it grows by about 5 jobs a day, so the time in the shop keeps rising until design check catches up. Hiring another printer would change nothing.</p>
+<p>At or above 100% utilisation, the queue keeps growing for as long as demand stays the same. Even well below 100%, queues and waits grow sharply as utilisation climbs when arrivals and work times vary, so a step running in the high 80s or 90s percent will often show long waits too.</p>
+<h2 id="raise-the-output-of-the-constraint">Raise the output of the constraint</h2>
+<p>Work through these in order. The early ones are cheap.</p>
+<ol><li><strong>Stop wasting its time.</strong> Never let the constraint sit idle: cover breaks, keep a small buffer of ready work in front of it, and move non-essential tasks off it.</li><li><strong>Feed it only good work.</strong> Check inputs before they reach the constraint, so it does not spend time on jobs that will be rejected. Rework at the constraint is the most costly kind.</li><li><strong>Offload.</strong> Move any part of its work that another, less busy step or role can do.</li><li><strong>Pace the rest to it.</strong> Releasing work faster than the constraint can take it only builds piles and hides problems. Release work at its pace.</li><li><strong>Add capacity.</strong> Only now: extra hours, another person, another machine, a tool. This is the expensive step; show the user the cost and the expected gain.</li><li><strong>Look again.</strong> Once the step is fixed, the constraint moves somewhere else. Recheck the numbers.</li></ol>
+<h2 id="traps">Traps</h2>
+<ul><li>Improving every step at once. It spreads effort and mostly helps steps that were not limiting.</li><li>Judging by how busy people look. A team can look very busy at a step that is not the constraint.</li><li>Ignoring variation. A step that averages enough capacity but has big swings still creates queues.</li><li>Treating a policy as a fact. Sometimes the constraint is a rule (&quot;all orders over a set value need director approval&quot;) rather than a resource. Ask who set it and whether it still makes sense.</li><li>Counting machine hours without operator hours. A machine that can run 8 hours but has someone to load and unload it for only 6 has about 6 hours of capacity, unless it really runs unattended.</li><li>Hiring before fixing. Adding people to a constraint that wastes half its time on rework doubles the waste.</li></ul>
+<h2 id="ask-before-acting">Ask before acting</h2>
+<p>The agent analyses and proposes. Changing schedules, staffing, release rules or approval rules affects people and money, so the agent presents each option with its cost and expected effect and waits for the user to decide. It does not message staff or change systems by itself.</p>
+<h2 id="deliver">Deliver</h2>
+<p>The step table with capacity and utilisation, the constraint named with the evidence for it, the estimated time in process today, a ranked list of actions with cost and expected effect, and what to measure to see if it worked.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/operations-skills --skill bottleneck-finder</code></pre><p>Or copy the <code>skills/bottleneck-finder</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#get-the-facts">Get the facts</a></li><li><a href="#four-signs-of-the-constraint">Four signs of the constraint</a></li><li><a href="#capacity-arithmetic">Capacity arithmetic</a></li><li><a href="#raise-the-output-of-the-constraint">Raise the output of the constraint</a></li><li><a href="#traps">Traps</a></li><li><a href="#ask-before-acting">Ask before acting</a></li><li><a href="#deliver">Deliver</a></li></ul></div>
+<div class="box"><h2>More Operations Skills</h2><ul><li><a href="../automation-candidate-review/">Process Automation Candidate Review</a></li><li><a href="../capacity-planner/">Staffing Capacity Planner</a></li><li><a href="../checklist-designer/">Operations Checklist Designer</a></li><li><a href="../escalation-matrix-builder/">Escalation Matrix Builder</a></li><li><a href="../operations-manual-builder/">Operations Manual Builder for Small Business</a></li><li><a href="../operations-metrics-setup/">Operations KPI and Metrics Setup</a></li><li><a href="../process-change-trial/">Process Change Trial with PDCA</a></li><li><a href="../process-compliance-audit/">Internal Process Compliance Audit</a></li><li><a href="../process-map-builder/">Process Map Builder with SIPOC and Swimlanes</a></li><li><a href="../raci-chart-builder/">RACI Matrix Builder</a></li><li><a href="../recurring-problem-root-cause/">Root Cause Analysis for Recurring Problems</a></li><li><a href="../recurring-task-calendar/">Recurring Task and Renewals Calendar</a></li><li><a href="../role-handover-plan/">Role Handover and Knowledge Transfer Plan</a></li><li><a href="../shift-handover-log/">Shift Handover Log Template</a></li><li><a href="../sop-library-control/">SOP Document Control and Version Library</a></li><li><a href="../sop-writer/">SOP Writer for Standard Operating Procedures</a></li><li><a href="../task-time-study/">Task Time Study for Standard Times</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

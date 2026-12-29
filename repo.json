@@ -1,0 +1,84 @@
+{
+  "name": "operations-skills",
+  "title": "Operations Skills",
+  "headline": "operations managers and small business owners who want SOPs, checklists, process maps and handovers so the work runs without one person",
+  "description": "Operations management agent skills: SOPs, checklists, process maps",
+  "intro": "Operations Skills is a free, open-source collection of 18 agent skills for operations management: write SOPs and checklists, map processes, run shift and role handovers, find the bottleneck, plan staffing capacity, set operations KPIs and fix recurring problems with root cause analysis. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and how to check the result for one operations job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For operations managers, team leads, office managers and small business owners who want the work to run the same way whoever is on shift. You get skills that turn what people know into procedures a new starter can follow, keep those procedures current, map how work really flows, pass work between shifts and people without dropping it, measure the few numbers that matter, size the team for the peak, and find the one step that holds everything up. The agent drafts and analyses; it asks before it changes systems, messages staff or publishes anything.",
+  "accent": "#1f4a3d",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "operations-management",
+    "sop",
+    "standard-operating-procedures",
+    "sop-template",
+    "checklists",
+    "process-mapping",
+    "process-improvement",
+    "business-process",
+    "raci-matrix",
+    "root-cause-analysis",
+    "capacity-planning",
+    "continuous-improvement",
+    "kpi",
+    "small-business",
+    "shift-handover"
+  ],
+  "tryFirst": [
+    {
+      "problem": "Only I know how this task works. I need it written down so staff can do it without me.",
+      "skill": "sop-writer"
+    },
+    {
+      "problem": "Orders keep piling up and we are always behind. Do I need to hire?",
+      "skill": "bottleneck-finder"
+    },
+    {
+      "problem": "Problems get lost between the day shift and the night shift.",
+      "skill": "shift-handover-log"
+    },
+    {
+      "problem": "A key person is leaving next month and nobody else knows their job.",
+      "skill": "role-handover-plan"
+    },
+    {
+      "problem": "We fixed this mistake last month and it is happening again.",
+      "skill": "recurring-problem-root-cause"
+    },
+    {
+      "problem": "I cannot take a holiday because the business cannot run without me.",
+      "skill": "operations-manual-builder"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is an SOP and how do I write one?",
+      "a": "An SOP (standard operating procedure) is the agreed, written way to do one recurring task so the result is the same whoever does it. Write it from watching the people who do the task well, one action per step with the expected result, then have someone new follow it alone and fix every point where they hesitate."
+    },
+    {
+      "q": "What is the difference between an SOP and a checklist?",
+      "a": "An SOP explains how to do a task step by step, so someone can learn and follow it. A checklist is a short memory aid for people who already know the task, used at a set moment to catch the few steps that are easy to miss and costly when missed."
+    },
+    {
+      "q": "What is a RACI matrix?",
+      "a": "A RACI matrix is a table of tasks and roles that marks who is Responsible for doing the work, who is Accountable for the outcome, who is Consulted before and who is Informed after. Each task should have exactly one Accountable role."
+    },
+    {
+      "q": "How do I find the bottleneck in a process?",
+      "a": "Look for the step with the biggest growing queue in front of it, that is busy all the time while later steps wait, and that has the lowest capacity compared with demand. Confirm it with capacity numbers for each step, because the busiest-looking team is not always the constraint."
+    },
+    {
+      "q": "What should a shift handover include?",
+      "a": "In a fixed order: anything critical right now, open work with its exact state, things to watch, expected events in the next shift and changes from normal. End with the incoming person repeating back the critical and open items so mistakes are caught before the outgoing person leaves."
+    },
+    {
+      "q": "What is the 5 whys method?",
+      "a": "The 5 whys is a root cause method where you keep asking why a problem happened until you reach a cause the process can control. Five is a habit, not a rule, and each answer should be checked against evidence, or the chain is only a story."
+    }
+  ]
+}
